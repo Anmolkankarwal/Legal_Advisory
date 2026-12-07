@@ -1,0 +1,11 @@
+# Research stack specified in Problem_Statement_and_Methodology_v4_2.docx
+faiss-cpu==1.11.0
+pymupdf==1.26.3
+sentence-transformers==5.1.1
+rank-bm25==0.2.2
+pydantic==2.11.7
+scikit-learn==1.7.1
+transformers==4.55.4
+torch==2.7.1
+numpy==2.2.6
+pandas==2.3.2
