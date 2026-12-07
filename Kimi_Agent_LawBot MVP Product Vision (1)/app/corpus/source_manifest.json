@@ -1,0 +1,37 @@
+{
+  "source_type": "NCRB Sankalan Portal HTML",
+  "embedding_tokenizer": "intfloat/e5-base-v2",
+  "created_date": "2026-10-30",
+  "sources": {
+    "BNS": {
+      "title": "Bharatiya Nyaya Sanhita, 2023",
+      "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html",
+      "file": "bns_chapters.html",
+      "sha256": "7d25273c0291f8e2a5cffa7e5ce2992bfff6e8b53b85a021e850384d45a1db8d",
+      "bytes": 786114,
+      "section_count": 358
+    },
+    "BNSS": {
+      "title": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNSS.html",
+      "file": "bnss_chapters.html",
+      "sha256": "36a3128371af4a6152fdf002203b9a4a71608217ebb6b2e68ffd6803cb0d093b",
+      "bytes": 1255962,
+      "section_count": 531
+    }
+  },
+  "validation": {
+    "BNS": {
+      "expected_sections": 358,
+      "extracted_sections": 358,
+      "empty_sections": 0
+    },
+    "BNSS": {
+      "expected_sections": 531,
+      "extracted_sections": 531,
+      "empty_sections": 0
+    },
+    "total_chunks": 1104,
+    "database_rows": 1104
+  }
+}
